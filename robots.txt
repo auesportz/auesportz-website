@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://auesportz.site/sitemap.xml
